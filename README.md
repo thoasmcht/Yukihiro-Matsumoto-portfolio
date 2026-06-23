@@ -6,10 +6,10 @@
   <a href="https://Yukihiro-portfolio-pi.vercel.app/">
     <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Site-6366F1?style=for-the-badge" alt="Live Demo"/>
   </a>
-  <a href="https://www.linkedin.com/in/Yukihiro-divyang-patni-644857185/">
+  <a href="https://www.linkedin.com/in/Yukihiro-Matsumoto-644857185/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-  <a href="mailto:patniYukihiro1311@gmail.com">
+  <a href="mailto:junhao.top.dev02@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
 </p>

@@ -52,7 +52,7 @@ const translations = {
         // About Section
         about: {
             title: 'About Me',
-            intro: "I'm an <strong>AI & Autonomous Systems Engineer</strong> focused on building production-grade intelligent systems \u2014 from <strong>LLM-powered applications</strong> and <strong>RAG pipelines</strong> to <strong>computer vision systems</strong> for real-world autonomous decision-making.",
+            intro: "I'm a <strong>Senior Full Stack AI Engineer</strong> with expertise in <strong>AI Agents</strong>, <strong>LLMs</strong>, <strong>RAG systems</strong>, <strong>Scalable Web Applications</strong> and <strong>Computer Vision</strong>. I build production-ready AI solutions that automate workflows, generate business value, and power intelligent autonomous decision-making.",
             p1: 'Currently pursuing my M.Sc. in Digital Technologies at The University of Tokyo & Institute of Science Tokyo, I combine deep ML knowledge with applied engineering. My projects span AI-driven safety systems, intelligent chatbots, and automated content pipelines \u2014 each built with proper MLOps practices, containerization, and CI/CD.',
             p2: "I don't just train models \u2014 I architect end-to-end AI solutions, from data ingestion to production deployment, with a strong focus on reproducibility, scalability, and real-world impact.",
             currentlyBasedIn: 'Currently Based In',
