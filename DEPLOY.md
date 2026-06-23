@@ -4,10 +4,10 @@
 
 ```bash
 # Navigate to project
-cd /Users/siddharthpatni/.gemini/antigravity/scratch/siddharth-portfolio
+cd /path/to/your/local/portfolio
 
 # Add GitHub remote (replace YOUR-USERNAME if needed)
-git remote add origin https://github.com/Siddharthpatni/portfolio.git
+git remote add origin https://github.com/thoasmcht/Yukihiro-Matsumoto-portfolio.git
 
 # Push code
 git branch -M main

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Yukihiro+Patni;AI+%2F+DevOps+Engineer;Full-Stack+Developer;M.Sc.+Digital+Technologies" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Yukihiro+Matsumoto;AI+%2F+DevOps+Engineer;Full-Stack+Developer;M.Sc.+Digital+Technologies" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@ Yukihiro-portfolio/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Yukihiro Matsumoto/Portfolio.git
+git clone https://github.com/thoasmcht/Yukihiro-portfolio.git
 
 # Navigate to project
 cd Portfolio
@@ -97,16 +97,16 @@ open index.html
 ## 📬 Contact
 
 <p align="center">
-  <strong>YaYukihiro Matsumoto</strong><br>
+  <strong>Yukihiro Matsumoto</strong><br>
   M.Sc. Digital Technologies @ The University of Tokyo & Institute of Science Tokyo<br>
   📍 Japan
 </p>
 
 <p align="center">
   <a href="https://Yukihiro-portfolio-pi.vercel.app/">Portfolio</a> •
-  <a href="https://github.com/Yukihiro Matsumoto">GitHub</a> •
-  <a href="https://www.linkedin.com/in/Yukihiro-divyang-patni-644857185/">LinkedIn</a> •
-  <a href="mailto:patniYukihiro1311@gmail.com">Email</a>
+  <a href="https://github.com/thoasmcht">GitHub</a> •
+  <a href="https://www.linkedin.com/in/Yukihiro-Matsumoto-644857185/">LinkedIn</a> •
+  <a href="mailto:junhao.top.dev02@gmail.com">Email</a>
 </p>
 
 ---
