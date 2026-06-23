@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Siddharth+Patni;AI+%2F+DevOps+Engineer;Full-Stack+Developer;M.Sc.+Digital+Technologies" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Yukihiro+Patni;AI+%2F+DevOps+Engineer;Full-Stack+Developer;M.Sc.+Digital+Technologies" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://siddharth-portfolio-pi.vercel.app/">
+  <a href="https://Yukihiro-portfolio-pi.vercel.app/">
     <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Site-6366F1?style=for-the-badge" alt="Live Demo"/>
   </a>
-  <a href="https://www.linkedin.com/in/siddharth-divyang-patni-644857185/">
+  <a href="https://www.linkedin.com/in/Yukihiro-divyang-patni-644857185/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-  <a href="mailto:patnisiddharth1311@gmail.com">
+  <a href="mailto:patniYukihiro1311@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
 </p>
@@ -55,7 +55,7 @@ A modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScr
 ## 📂 Project Structure
 
 ```
-siddharth-portfolio/
+Yukihiro-portfolio/
 ├── index.html           # Main entry point
 ├── styles.css           # Core styles & dark mode
 ├── expertise.css        # Expertise section styles
@@ -71,7 +71,7 @@ siddharth-portfolio/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Siddharthpatni/Portfolio.git
+git clone https://github.com/Yukihiro Matsumoto/Portfolio.git
 
 # Navigate to project
 cd Portfolio
@@ -97,16 +97,16 @@ open index.html
 ## 📬 Contact
 
 <p align="center">
-  <strong>Siddharth Patni</strong><br>
+  <strong>YaYukihiro Matsumoto</strong><br>
   M.Sc. Digital Technologies @ The University of Tokyo & Institute of Science Tokyo<br>
   📍 Japan
 </p>
 
 <p align="center">
-  <a href="https://siddharth-portfolio-pi.vercel.app/">Portfolio</a> •
-  <a href="https://github.com/Siddharthpatni">GitHub</a> •
-  <a href="https://www.linkedin.com/in/siddharth-divyang-patni-644857185/">LinkedIn</a> •
-  <a href="mailto:patnisiddharth1311@gmail.com">Email</a>
+  <a href="https://Yukihiro-portfolio-pi.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/Yukihiro Matsumoto">GitHub</a> •
+  <a href="https://www.linkedin.com/in/Yukihiro-divyang-patni-644857185/">LinkedIn</a> •
+  <a href="mailto:patniYukihiro1311@gmail.com">Email</a>
 </p>
 
 ---
