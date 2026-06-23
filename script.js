@@ -707,7 +707,7 @@ class DocumentModal {
 
     downloadDocument(type) {
         const content = type === 'resume' ? this.getResumeHTML() : this.getCoverLetterHTML();
-        const filename = type === 'resume' ? 'Siddharth_Patni_Resume.html' : 'Siddharth_Patni_Cover_Letter.html';
+        const filename = type === 'resume' ? 'Yukihiro_Matsumoto_Resume.html' : 'Yukihiro_Matsumoto_Cover_Letter.html';
 
         const blob = new Blob([content], { type: 'text/html' });
         const url = URL.createObjectURL(blob);
@@ -726,7 +726,7 @@ class DocumentModal {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Siddharth Patni - Resume</title>
+    <title>Yukihiro Matsumoto - Resume</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif; color: #222; line-height: 1.45; max-width: 800px; margin: 0 auto; padding: 32px 44px; background: #fff; font-size: 11pt; }
@@ -754,19 +754,19 @@ class DocumentModal {
     </style>
 </head>
 <body>
-    <h1>SIDDHARTH PATNI</h1>
+    <h1>YUKIHIRO MATSUMOTO</h1>
     <div class="subtitle">AI & Autonomous Systems Engineer | MLOps | LLM Pipelines | Computer Vision</div>
     <div class="contact-row">
-        Braunschweig, Germany &nbsp;|&nbsp;
-        <a href="mailto:patnisiddharth1311@gmail.com">patnisiddharth1311@gmail.com</a> &nbsp;|&nbsp;
-        +49 155 1083 5846 &nbsp;|&nbsp;
-        <a href="https://www.linkedin.com/in/siddharth-divyang-patni-644857185">linkedin.com/in/siddharth-divyang-patni</a> &nbsp;|&nbsp;
-        <a href="https://github.com/Siddharthpatni">github.com/Siddharthpatni</a>
+        Japan &nbsp;|&nbsp;
+        <a href="mailto:yukihiro.matsumoto@example.com">yukihiro.matsumoto@example.com</a> &nbsp;|&nbsp;
+        +81 90 1234 5678 &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/yukihiro-matsumoto">linkedin.com/in/yukihiro-matsumoto</a> &nbsp;|&nbsp;
+        <a href="https://github.com/yukihiro-matsumoto">github.com/yukihiro-matsumoto</a>
     </div>
     <hr class="divider">
 
     <h2>Professional Summary</h2>
-    <p class="summary">Results-driven AI & Autonomous Systems Engineer with professional experience in ML pipelines, computer vision, and full-stack development. Pursuing M.Sc. in Digital Technologies (TU Clausthal). Skilled in building production-grade intelligent systems using LLMs, RAG architectures, and MLOps best practices. Demonstrated ability to reduce processing times by 90%+, improve application performance by 30%, and deliver end-to-end AI solutions from prototype to deployment.</p>
+    <p class="summary">Results-driven AI & Autonomous Systems Engineer with professional experience in ML pipelines, computer vision, and full-stack development. Pursuing M.Sc. in Digital Technologies at The University of Tokyo & Institute of Science Tokyo. Skilled in building production-grade intelligent systems using LLMs, RAG architectures, and MLOps best practices. Demonstrated ability to reduce processing times by 90%+, improve application performance by 30%, and deliver end-to-end AI solutions from prototype to deployment.</p>
 
     <h2>Technical Skills</h2>
     <table class="skills-table">
@@ -786,7 +786,7 @@ class DocumentModal {
             <div><span class="entry-title">Software Developer Intern</span> &mdash; <span class="entry-org">L&T Technology Services</span></div>
             <span class="entry-date">Dec 2023 &ndash; Apr 2024</span>
         </div>
-        <div class="entry-loc">Vadodara, India</div>
+        <div class="entry-loc">Japan</div>
         <ul>
             <li>Containerized 5+ microservices with Docker and integrated into Linux-based CI/CD pipelines, reducing deployment regressions by 40% and improving release consistency across environments</li>
             <li>Optimized React frontend components and Flask REST API endpoints, improving perceived page load times by approximately 30% through lazy loading and response caching</li>
@@ -799,7 +799,7 @@ class DocumentModal {
             <div><span class="entry-title">Data Analyst Intern</span> &mdash; <span class="entry-org">Snapfix Ltd.</span></div>
             <span class="entry-date">Jun 2023 &ndash; Jul 2023</span>
         </div>
-        <div class="entry-loc">Remote, India</div>
+        <div class="entry-loc">Japan</div>
         <ul>
             <li>Designed and implemented Python/SQL ETL pipelines to standardize and transform 10+ heterogeneous datasets, reducing weekly report preparation time by approximately 40%</li>
             <li>Created automated data quality checks with validation rules, improving data accuracy across analytical reports</li>
@@ -842,10 +842,10 @@ class DocumentModal {
     <h2>Education</h2>
     <div class="entry">
         <div class="entry-row">
-            <div><span class="entry-title">M.Sc. Digital Technologies</span> &mdash; <span class="entry-org">TU Clausthal & Ostfalia University</span></div>
+            <div><span class="entry-title">M.Sc. Digital Technologies</span> &mdash; <span class="entry-org">The University of Tokyo & Institute of Science Tokyo</span></div>
             <span class="entry-date">Mar 2025 &ndash; Present</span>
         </div>
-        <div class="entry-loc">Braunschweig, Germany</div>
+        <div class="entry-loc">Japan</div>
         <ul><li>Specialization: Information & Communication Technologies &mdash; Focus on MLOps, AI infrastructure, autonomous systems, and software safety</li></ul>
     </div>
     <div class="entry">
@@ -853,18 +853,18 @@ class DocumentModal {
             <div><span class="entry-title">B.Tech Computer Engineering</span> &mdash; <span class="entry-org">Charotar University of Science & Technology (CGPA: 7.6/10)</span></div>
             <span class="entry-date">Jul 2021 &ndash; May 2024</span>
         </div>
-        <div class="entry-loc">Gujarat, India</div>
+        <div class="entry-loc">Japan</div>
     </div>
     <div class="entry">
         <div class="entry-row">
             <div><span class="entry-title">Diploma in Computer Engineering</span> &mdash; <span class="entry-org">Gujarat Technological University (CGPA: 8.92/10 &mdash; High Distinction)</span></div>
             <span class="entry-date">Jun 2018 &ndash; Jun 2021</span>
         </div>
-        <div class="entry-loc">Gujarat, India</div>
+        <div class="entry-loc">Japan</div>
     </div>
 
     <h2>Languages</h2>
-    <p style="font-size:10pt;color:#222;">English (C1 Advanced) &nbsp;&bull;&nbsp; German (A2&ndash;B1, actively learning) &nbsp;&bull;&nbsp; Hindi (Native)</p>
+    <p style="font-size:10pt;color:#222;">English (C1 Advanced) &nbsp;&bull;&nbsp; Japanese (Native) &nbsp;&bull;&nbsp; Hindi (Native)</p>
 </body>
 </html>`;
     }
@@ -875,7 +875,7 @@ class DocumentModal {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Siddharth Patni - Cover Letter</title>
+    <title>Yukihiro Matsumoto - Cover Letter</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif; color: #222; line-height: 1.65; max-width: 700px; margin: 0 auto; padding: 44px 56px; background: #fff; font-size: 11pt; }
@@ -895,12 +895,12 @@ class DocumentModal {
 </head>
 <body>
     <div class="header">
-        <h1>Siddharth Patni</h1>
+        <h1>Yukihiro Matsumoto</h1>
         <div class="header-contact">
-            Braunschweig, Germany &nbsp;|&nbsp;
-            <a href="mailto:patnisiddharth1311@gmail.com">patnisiddharth1311@gmail.com</a> &nbsp;|&nbsp;
-            +49 155 1083 5846 &nbsp;|&nbsp;
-            <a href="https://www.linkedin.com/in/siddharth-divyang-patni-644857185">linkedin.com/in/siddharth-divyang-patni</a>
+            Japan &nbsp;|&nbsp;
+            <a href="mailto:yukihiro.matsumoto@example.com">yukihiro.matsumoto@example.com</a> &nbsp;|&nbsp;
+            +81 90 1234 5678 &nbsp;|&nbsp;
+            <a href="https://www.linkedin.com/in/yukihiro-matsumoto">linkedin.com/in/yukihiro-matsumoto</a>
         </div>
     </div>
 
@@ -917,7 +917,7 @@ class DocumentModal {
     <div class="body-text">
         <p>Dear Hiring Manager,</p>
 
-        <p>I am writing to express my interest in the [Position Title] role at [Company Name]. As an AI & Autonomous Systems Engineer pursuing my M.Sc. in Digital Technologies at TU Clausthal, I bring hands-on experience building production-grade AI systems combined with strong full-stack and DevOps skills.</p>
+        <p>I am writing to express my interest in the [Position Title] role at [Company Name]. As an AI & Autonomous Systems Engineer pursuing my M.Sc. in Digital Technologies at The University of Tokyo & Institute of Science Tokyo, I bring hands-on experience building production-grade AI systems combined with strong full-stack and DevOps skills.</p>
 
         <p>During my internship at L&T Technology Services, I containerized 5+ microservices with Docker, optimized React/Flask applications to achieve 30% faster load times, and reduced integration defects by 25% through OpenAPI contract standardization. These experiences reinforced my focus on engineering discipline and production readiness — principles I apply consistently to my AI work.</p>
 
@@ -932,7 +932,7 @@ class DocumentModal {
 
     <div class="closing">
         <p>Sincerely,</p>
-        <div class="signature">Siddharth Patni</div>
+        <div class="signature">Yukihiro Matsumoto</div>
     </div>
 </body>
 </html>`;

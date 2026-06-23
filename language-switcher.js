@@ -53,7 +53,7 @@ const translations = {
         about: {
             title: 'About Me',
             intro: "I'm an <strong>AI & Autonomous Systems Engineer</strong> focused on building production-grade intelligent systems \u2014 from <strong>LLM-powered applications</strong> and <strong>RAG pipelines</strong> to <strong>computer vision systems</strong> for real-world autonomous decision-making.",
-            p1: 'Currently pursuing my M.Sc. in Digital Technologies at TU Clausthal & Ostfalia University, I combine deep ML knowledge with applied engineering. My projects span AI-driven safety systems, intelligent chatbots, and automated content pipelines \u2014 each built with proper MLOps practices, containerization, and CI/CD.',
+            p1: 'Currently pursuing my M.Sc. in Digital Technologies at The University of Tokyo & Institute of Science Tokyo, I combine deep ML knowledge with applied engineering. My projects span AI-driven safety systems, intelligent chatbots, and automated content pipelines \u2014 each built with proper MLOps practices, containerization, and CI/CD.',
             p2: "I don't just train models \u2014 I architect end-to-end AI solutions, from data ingestion to production deployment, with a strong focus on reproducibility, scalability, and real-world impact.",
             currentlyBasedIn: 'Currently Based In',
             languages: 'Languages',
@@ -145,7 +145,7 @@ const translations = {
         about: {
             title: 'Über mich',
             intro: 'Ich bin <strong>KI & Autonome Systeme Ingenieur</strong> mit Fokus auf die Entwicklung produktionsreifer intelligenter Systeme \u2014 von <strong>LLM-gestützten Anwendungen</strong> und <strong>RAG-Pipelines</strong> bis hin zu <strong>Computer Vision Systemen</strong>.',
-            p1: 'Während meines M.Sc.-Studiums in Digital Technologies an der TU Clausthal & Ostfalia verbinde ich tiefes ML-Wissen mit angewandtem Engineering. Meine Projekte umfassen KI-gestützte Sicherheitssysteme, intelligente Chatbots und automatisierte Content-Pipelines.',
+            p1: 'Während meines M.Sc.-Studiums in Digital Technologies an der The University of Tokyo & Institute of Science Tokyo verbinde ich tiefes ML-Wissen mit angewandtem Engineering. Meine Projekte umfassen KI-gestützte Sicherheitssysteme, intelligente Chatbots und automatisierte Content-Pipelines.',
             p2: 'Ich trainiere nicht nur Modelle \u2014 ich entwerfe End-to-End-KI-Lösungen von der Datenaufnahme bis zum Produktions-Deployment.',
             currentlyBasedIn: 'Aktueller Standort',
             languages: 'Sprachen',
@@ -350,7 +350,7 @@ class LanguageSwitcher {
         // Footer
         const footerText = document.querySelector('.footer p');
         if (footerText) {
-            footerText.innerHTML = `&copy; 2026 Siddharth Patni. ${t.footer.copyright}`;
+            footerText.innerHTML = `&copy; 2026 Yukihiro Matsumoto. ${t.footer.copyright}`;
         }
     }
 }

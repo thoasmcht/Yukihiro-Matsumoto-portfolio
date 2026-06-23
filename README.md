@@ -98,8 +98,8 @@ open index.html
 
 <p align="center">
   <strong>Siddharth Patni</strong><br>
-  M.Sc. Digital Technologies @ TU Clausthal & Ostfalia University<br>
-  📍 Braunschweig, Germany
+  M.Sc. Digital Technologies @ The University of Tokyo & Institute of Science Tokyo<br>
+  📍 Japan
 </p>
 
 <p align="center">
